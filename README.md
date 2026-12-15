@@ -40,4 +40,6 @@ In this project, I worked with a team to forecast monthly temperatures using his
 ### 1. Exploratory Time-Series & Seasonality Diagnostics
 | Monthly Temperature Time-Series Plot | Autocorrelation Function (ACF) Plot |
 | :---: | :---: |
+| ![Monthly Temperature Time-Series Plot](assets/TimeSeries.png) | ![Autocorrelation Function (ACF) Plot](assets/TempACFPlot.png) |
+| *Strong indicator of seasonality with no trend. * | *Confirms seasonality with spikes every 12 lags.* |
 
