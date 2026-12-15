@@ -47,6 +47,7 @@ In this project, I worked with a team to forecast monthly temperatures using his
 | All Models vs. Actual Temperature Plot (Final 5-Month Holdout) | Additive Winters Predicted vs. Actual Full Time Series |
 | :---: | :---: |
 | ![All Models vs. Actual Temperature Plot (Final 5-Month Holdout)](assets/TempPrevsActPlot.png) | ![Additive Winters Predicted vs. Actual Full Time Series](assets/TempAddWinPrevsActPlot.png) |
+| *All four models track the late 2020 upward trend with Additive Winters staying closest to actual tmperatures.* | *Additive Winters closely mirrors the repeating 12 month cycle across 2000-2020*|
 
 
 
