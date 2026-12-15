@@ -9,3 +9,4 @@ In this project, I worked with a team to forecast monthly temperatures using his
 3. **Model Optimization and Validation:** Compare in-sample fit and out-of-sample holdout accuracy accross a 50-month and 5-month dorecat horizon using MAPE, MAE, MSE, and RMSE.
 
 ## Dataset
+- 
