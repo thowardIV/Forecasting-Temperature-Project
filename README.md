@@ -10,3 +10,9 @@ In this project, I worked with a team to forecast monthly temperatures using his
 
 ## Dataset
 - <a href="https://github.com/thowardIV/Forecasting-Temperature-Project/blob/main/assets/Rainfall_data.csv">Dataset</a>
+
+## Slide Deck
+- <a href="https://github.com/thowardIV/Forecasting-Temperature-Project/blob/main/assets/ForecastingTemperaturePresentation.pdf">Slide Deck</a>
+
+## Project Paper
+- <a href="https://github.com/thowardIV/Forecasting-Temperature-Project/blob/main/assets/ForecastingTemperatureFinalReport.pdf">Project Paper</a>
