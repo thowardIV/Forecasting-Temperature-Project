@@ -44,5 +44,9 @@ In this project, I worked with a team to forecast monthly temperatures using his
 | *Strong indicator of seasonality with no trend.* | *Confirms seasonality with spikes every 12 lags.* |
 
 ### 2. Holdout Forecast Comparisons
+| All Models vs. Actual Temperature Plot (Final 5-Month Holdout) | Additive Winters Predicted vs. Actual Full Time Series |
+| :---: | :---: |
+| ![All Models vs. Actual Temperature Plot (Final 5-Month Holdout)](assets/TempPrevsActPlot.png) | ![Additive Winters Predicted vs. Actual Full Time Series](assets/TempAddWinPrevsActPlot.png) |
+
 
 
