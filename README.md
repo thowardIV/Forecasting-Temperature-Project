@@ -56,6 +56,9 @@ In this project, I worked with a team to forecast monthly temperatures using his
 2. **Model Selection & Out-of-Sample Generalization:**
    - Relying solely on in-sample fit would have favored Multiple Regression, which had the lowest fit MAPE (`8.135%`) and fit MSE (`2.461`) in the 50 month split
    - Evaluating across both a 50 month and 5 month holdout showed that Additive Winters generalized best while being more parsimonious than Seasonal ARIMA and requiring fewer estimated terms than regression
+3. **Commercial Application & Future Work:**
+   - **Operational Planning:** Reliable monthly temperature forecasts can support seasonal inventory, energy demand, and scheduling decisions in weather sensiive industries,
+   - **Next Steps:** Future iterations can incorporate additional meteorological predictors from the dataset (such as rainfall, relative humidity, and specific humidity) into regression models. We could also evaluate performance across rolling or varied forecast horizons.
 
 
 
