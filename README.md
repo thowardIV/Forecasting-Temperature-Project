@@ -18,9 +18,12 @@ In this project, I worked with a team to forecast monthly temperatures using his
 - <a href="https://github.com/thowardIV/Forecasting-Temperature-Project/blob/main/assets/ForecastingTemperatureFinalReport.pdf">Project Paper</a>
 
 ## Preprocessing
-- Combined Year, Month, and Day fields into a single monthly date index in SAS across all 252 observations
+- Combined `Year`, `Month`, and `Day` fields into a single monthly `date` index in SAS across all 252 observations
 - Created a sequential time index (t) and 11 monthly dummy variables (month1 - month11, with December as the baseline) for regression modeling
 - Masked holdout observations to missing during training across two validation windows:
   - **50-Month Holdout:** First 202 months training/ last 50 months testing
   - **Final 5-Month Holdout:** First 247 months training/ last 5 months testing (Aug 2020 - Dec 2020)
+ 
+## Key Variables
+`Temperature`, `date`, `Year`, `Month`, `Day`, `t`, `month1`-`month11`
 
