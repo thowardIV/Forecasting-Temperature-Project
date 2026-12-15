@@ -49,5 +49,13 @@ In this project, I worked with a team to forecast monthly temperatures using his
 | ![All Models vs. Actual Temperature Plot (Final 5-Month Holdout)](assets/TempPrevsActPlot.png) | ![Additive Winters Predicted vs. Actual Full Time Series](assets/TempAddWinPrevsActPlot.png) |
 | *All four models track the late 2020 upward trend with Additive Winters staying closest to actual temperatures.* | *Additive Winters closely mirrors the repeating 12 month cycle across 2000-2020*|
 
+## Key Insights & Practical Recommendations
+1. **Seasonality Structure (Additive vs. Multiplicative):**
+   - Both the time-series plot and ACF confirmed a highly regular 12 month cycle with no clear trend and consistent seasonality
+   - Because seasonal amplitude stayed roughly consistent, Additive Winters consistently outperformed Multiplicative Winters,
+2. **Model Selection & Out-of-Sample Generalization:**
+   - Relying solely on in-sample fit would have favored Multiple Regression, which had the lowest fit MAPE (`8.135%`) and fit MSE (`2.461`) in the 50 month split
+   - Evaluating across both a 50 month and 5 month holdout showed that Additive Winters generalized best while being more parsimonious than Seasonal ARIMA and requiring fewer estimated terms than regression
+
 
 
