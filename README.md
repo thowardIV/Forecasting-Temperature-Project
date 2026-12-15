@@ -35,3 +35,9 @@ In this project, I worked with a team to forecast monthly temperatures using his
 | Multiplicative Winters | 8.690% / 1.262 / 2.536 | 10.341% / 1.178 / 2.008 | Close runner-up with strong generalization (5-month RMSE: `1.417`), though allowing seasonal swings to scale with series level slightly trailed the additive form. |
 | Multiple Regression | 8.699% / 1.268 / 2.540 | 11.082% / 1.246 / 2.232 | Strong baseline (Adjusted R2=0.9219R^2 = 0.9219R2=0.9219, VIF<10\\text{VIF} < 10VIF<10) with the lowest in-sample fit MAPE (`8.315%`) and fit MSE (`2.461`) on the 50-month split, but higher squared error on the final 5-month holdout. |
 
+## Visual Insights
+
+### 1. Exploratory Time-Series & Seasonality Diagnostics
+| Monthly Temperature Time-Series Plot | Autocorrelation Function (ACF) Plot |
+| :---: | :---: |
+
